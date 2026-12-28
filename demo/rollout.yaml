@@ -12,7 +12,7 @@ spec:
     spec:
       containers:
       - name: web
-        image: argoproj/rollouts-demo:green
+        image: argoproj/rollouts-demo:blue
         ports: [{containerPort: 8080}]
   strategy:
     blueGreen:
